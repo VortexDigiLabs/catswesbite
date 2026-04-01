@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-rajdhani: "Rajdhani", sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+
+  --color-bg-main: #050505;
+  --color-bg-alt: #0a0a0a;
+  --color-accent: #00d4ff; /* Neon blue from logo */
+  --color-accent-alt: #ff2a2a; /* Neon red from logo */
+  --color-text-muted: #8e9299;
+  --color-text-gold: #e2e8f0; /* Metallic silver/white */
+}
+
+body {
+  @apply bg-bg-main text-white font-space antialiased selection:bg-accent selection:text-white overflow-x-hidden;
+}
+
+/* Hide scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
